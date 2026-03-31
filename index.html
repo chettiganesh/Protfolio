@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chetti Ganesh | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Ganesh, a Full Stack Developer & Problem Solver.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-content">
+            <a href="#hero" class="logo">Chetti Ganesh<span>.</span></a>
+            <div class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certificates" class="nav-link">Certificates</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="greeting animate-fade-up">Hello, I'm</span>
+                <h1 class="name animate-fade-up" style="animation-delay: 0.1s">Chetti Ganesh</h1>
+                <h2 class="title animate-fade-up" style="animation-delay: 0.2s">Full Stack Developer <br>&amp; Problem
+                    Solver</h2>
+                <p class="tagline animate-fade-up" style="animation-delay: 0.3s">Building modern, scalable, and visually
+                    stunning web experiences while solving complex algorithmic challenges.</p>
+                <div class="cta-group animate-fade-up" style="animation-delay: 0.4s">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade-up" style="animation-delay: 0.5s">
+                <div class="abstract-shape"
+                    style="overflow: hidden; border: 4px solid var(--surface-color); box-shadow: var(--card-shadow); display: flex; align-items: center; justify-content: center; width: 400px; height: 400px;">
+                    <img src="certificates/photo.jpeg" alt="Chetti Ganesh"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">About Me</h2>
+            <div class="about-grid reveal-fade-up">
+                <div class="about-text">
+                    <p>I am Chetti Ganesh, a B.Tech CSE student at Lovely Professional University, with a strong
+                        foundation in modern web technologies. I enjoy solving complex problems and turning creative
+                        ideas into scalable, functional digital products.</p>
+                    <p>My technical journey involves building projects with <strong>React.js, Node.js, Express.js, and
+                            MongoDB</strong>, alongside strong foundations in <strong>C++, Java, and Python</strong>. I
+                        am continuously learning to broaden my full-stack capabilities.</p>
+                    <div class="career-goal">
+                        <div class="goal-icon"><i class="fas fa-rocket"></i></div>
+                        <div>
+                            <strong>Career Goal:</strong>
+                            <span>To become an expert Full-Stack Developer, architecting scalable systems and creating
+                                intuitive user experiences that make a real-world impact.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="window-body">
+                            <code>
+                                <span class="keyword">const</span> <span class="variable">developer</span> = {<br>
+                                &nbsp;&nbsp;name: <span class="string">'Ganesh'</span>,<br>
+                                &nbsp;&nbsp;role: <span class="string">'Full Stack Developer'</span>,<br>
+                                &nbsp;&nbsp;hobby: <span class="string">'Problem Solving'</span>,<br>
+                                &nbsp;&nbsp;passion: <span class="string">'Building Web Apps'</span><br>
+                                };<br>
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section glass-bg">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">My Skills</h2>
+            <div class="skills-grid reveal-fade-up">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fab fa-react skill-icon"></i> React.js</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fab fa-node-js skill-icon"></i> Node.js & Express</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fab fa-js skill-icon"></i> JavaScript / HTML / CSS</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fas fa-database skill-icon"></i> MongoDB & MySQL</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fab fa-cuttlefish skill-icon"></i> C++ / Java / Python</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fab fa-git-alt skill-icon"></i> Git & GitHub</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="85"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">Education</h2>
+            <div class="education-timeline reveal-fade-up">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Technology, CSE</h3>
+                        <h4>Lovely Professional University | Phagwara, Punjab</h4>
+                        <p class="timeline-date">Aug 2022 – Jul 2026</p>
+                        <p>Computer Science and Engineering (CPI: 7.9)</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>12th Standard</h3>
+                        <h4>Sri Chaitanya Junior College | Visakhapatnam, AP</h4>
+                        <p class="timeline-date">Jul 2021 – Jul 2022</p>
+                        <p>Higher Secondary Education (Aggregate: 90.7%)</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>10th Standard</h3>
+                        <h4>Ascent Classes | Visakhapatnam, AP</h4>
+                        <p class="timeline-date">Mar 2019 – Jul 2020</p>
+                        <p>Secondary Education (CGPA: 10.0)</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section glass-bg">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card reveal-fade-up">
+                    <div class="project-image"
+                        style="background: url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80') center/cover;">
+                    </div>
+                    <div class="project-content">
+                        <h3>Traffic Violation Reporting System</h3>
+                        <p>Developed a full-stack system that simplifies reporting of traffic offenses, supports secure
+                            user login, role-based access control, and allows authorities to efficiently manage
+                            violation records and fines.</p>
+                        <div class="tech-stack">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <a href="https://github.com/chetti-ganesh" class="btn btn-outline btn-small" target="_blank"><i
+                                class="fab fa-github"></i> View Source</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal-fade-up" style="transition-delay: 0.1s">
+                    <div class="project-image"
+                        style="background: url('https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80') center/cover;">
+                    </div>
+                    <div class="project-content">
+                        <h3>Online Grocery E-Commerce</h3>
+                        <p>A full-stack grocery shopping web application that streamlines online purchasing, supports
+                            secure authentication, and enables admins to efficiently manage product inventory and
+                            updates.</p>
+                        <div class="tech-stack">
+                            <span>HTML/CSS/JS</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                        <a href="https://github.com/chetti-ganesh" class="btn btn-outline btn-small" target="_blank"><i
+                                class="fab fa-github"></i> View Source</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates section">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">Certifications & Training</h2>
+            <div class="projects-grid">
+
+                <div class="project-card reveal-fade-up">
+                    <div class="project-image"
+                        style="background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Digital System Design</h3>
+                        <p><strong>LPU - Centre for Professional Enhancement (Jul '25)</strong><br>Designed a 4-bit ALU
+                            with optimized combinational logic and accurate multiplexing control. Validated via thorough
+                            truth tables for 100% operational accuracy.</p>
+                        <div class="tech-stack" style="margin-top: 1rem;">
+                            <span>ALU Design</span>
+                            <span>Logic Gates</span>
+                            <span>Hardware</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-fade-up">
+                    <iframe src="certificates/hack code a hunt.pdf#toolbar=0&navpanes=0&scrollbar=0" width="100%"
+                        height="220px"
+                        style="border:none; border-bottom: 1px solid var(--border-color); pointer-events: none;"
+                        title="Code A Hunt Hackathon"></iframe>
+                    <div class="project-content">
+                        <h3>Code A Hunt Hackathon</h3>
+                        <p>Certificate of Participation / Achievement (Mar '24)</p>
+                        <a href="certificates/hack code a hunt.pdf" class="btn btn-outline btn-small" target="_blank"><i
+                                class="fas fa-external-link-alt"></i> View Certificate</a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-fade-up">
+                    <iframe src="certificates/python ud.pdf#toolbar=0&navpanes=0&scrollbar=0" width="100%"
+                        height="220px"
+                        style="border:none; border-bottom: 1px solid var(--border-color); pointer-events: none;"
+                        title="Python Complete Course"></iframe>
+                    <div class="project-content">
+                        <h3>Python Complete Course</h3>
+                        <p>Comprehensive Python Training for Beginners (Dec '23)</p>
+                        <a href="certificates/python ud.pdf" class="btn btn-outline btn-small" target="_blank"><i
+                                class="fas fa-external-link-alt"></i> View Certificate</a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-fade-up">
+                    <iframe src="certificates/cadp.pdf#toolbar=0&navpanes=0&scrollbar=0" width="100%" height="220px"
+                        style="border:none; border-bottom: 1px solid var(--border-color); pointer-events: none;"
+                        title="CADP Job Simulation"></iframe>
+                    <div class="project-content">
+                        <h3>CADP Job Simulation</h3>
+                        <p>Corporate Analyst Development Program (Oct '23)</p>
+                        <a href="certificates/cadp.pdf" class="btn btn-outline btn-small" target="_blank"><i
+                                class="fas fa-external-link-alt"></i> View Certificate</a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-fade-up">
+                    <iframe src="certificates/bootcamp js&rect js a to z.pdf#toolbar=0&navpanes=0&scrollbar=0"
+                        width="100%" height="220px"
+                        style="border:none; border-bottom: 1px solid var(--border-color); pointer-events: none;"
+                        title="JavaScript & React.js Bootcamp"></iframe>
+                    <div class="project-content">
+                        <h3>JavaScript & React.js Bootcamp</h3>
+                        <p>Comprehensive A to Z Bootcamp (Mar '24)</p>
+                        <a href="certificates/bootcamp js&rect js a to z.pdf" class="btn btn-outline btn-small"
+                            target="_blank"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-fade-up">
+                    <img src="certificates/Cyber drill.png" alt="CyberDrill Workshop"
+                        style="width: 100%; height: 220px; object-fit: cover; border-bottom: 1px solid var(--border-color);">
+                    <div class="project-content">
+                        <h3>CyberDrill Workshop</h3>
+                        <p>Hands-on Cyber Security Workshop (Feb '24)</p>
+                        <a href="certificates/Cyber drill.png" class="btn btn-outline btn-small" target="_blank"><i
+                                class="fas fa-external-link-alt"></i> View Certificate</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section glass-bg">
+        <div class="container text-center reveal-fade-up">
+            <h2 class="section-title">My Resume</h2>
+            <p class="resume-text">Want to know more about my academic background, skills, and detailed experience?
+                Download my resume to learn more.</p>
+            <a href="cv.pdf" class="btn btn-primary btn-large" download><i class="fas fa-file-pdf"></i> Download
+                Resume</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">Get In Touch</h2>
+            <div class="contact-wrapper reveal-fade-up">
+                <div class="contact-info">
+                    <h3>Let's build something!</h3>
+                    <p>I am actively open to new opportunities, collaborations, and internships. Feel free to reach out
+                        to me.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>chettiganesh137@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Based in India</span>
+                        </div>
+                    </div>
+
+                    <div class="social-circles">
+                        <a href="https://github.com/chetti-ganesh" aria-label="GitHub" target="_blank"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/chettiganesh137/" aria-label="LinkedIn" target="_blank"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" required
+                            placeholder="Hello Ganesh, I'd like to discuss..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                            class="fas fa-paper-plane"></i></button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">Chetti Ganesh<span>.</span></div>
+                <p>&copy; 2026 Chetti Ganesh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="splash-cursor.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

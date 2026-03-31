@@ -1,0 +1,51 @@
+Chetti Ganesh 
+LinkedIn: chettiganesh137                                                                                          Email:  chettiganesh137@gmail.com 
+GitHub:   chetti ganesh  Mobile: +91 7569899258 
+SKILLS 
+ 
+• Languages: C++, Java, Python, HTML, CSS, JavaScript  
+• Frameworks: React.js, Node.js, Express.js, Tailwind CSS 
+• Tools/Platforms: MySQL, MongoDB, VS Code, Git, GitHub, Chrome DevTools 
+• Soft Skills: Problem-Solving, Adaptability, Time Management 
+PROJECTS 
+Traffic Violation Reporting and Fine Payment System | GitHub Nov’ 25 
+• Developed a full-stack traffic Violation Reporting and Fine Payment System that simplifies reporting of traffic 
+offenses, supports secure user login, and allows authorities to efficiently manage violation records and fines.  
+• Implemented a responsive front-end using React.js, integrated dynamic violation and payment tracking 
+features, and configured backend operations with Node.js, Express.js, MongoDB, and REST APIs to 
+ensure smooth communication between the user interface and database. 
+• Delivered a full-stack web application with real-time violation management, secure fine payment functionality, 
+role-based access control (Admin/Officer/User), and centralized dashboard management for efficient record 
+handling. 
+Online Grocery Shop E-Commerce Web App | GitHub Mar’ 25 
+• Developed a full-stack grocery shopping web application that streamlines online purchasing, supports secure 
+user authentication, and enables admins to efficiently manage product inventory and updates. 
+• Implemented a responsive front-end using HTML and CSS, integrated dynamic cart and product interactions via 
+JavaScript, and configured backend operations with PHP, MySQL, and custom  APIs to ensure smooth 
+synchronization between UI and database processes. 
+• Delivered a complete e-commerce system with real-time cart management, secure authentication, admin product 
+control, and automated invoicing. 
+TRAINING 
+Lovely Professional University – Centre for Professional Enhancement | Certificate Jul’ 25 
+Digital System Design (Skill Development  Course) 
+• Designed and developed a 4-bit ALU supporting essential arithmetic and logic operations using optimized 
+combinational logic and multiplexing control. 
+• Validated and simulated all ALU functionalities through detailed truth tables and digital testing environments, 
+ensuring 100% operational accuracy, reliable switching between modes, and stable output across all inputs. 
+• Optimized gate-level and arithmetic circuits to minimize propagation delay, improving overall 
+hardware performance. 
+CERTIFICATES /CERTIFICATIONS 
+• Code A Hunt Hackathon | Certificate Mar’ 24 
+• Python Complete Course for Beginners| Certificate Dec’ 23 
+• freeCodecamp – Responsive Web Design Certificate | Certificate Sep’ 23 
+• Corporate Analyst Development Program (CADP) Job Simulation | Certificate Oct’ 23 
+Extra-Curricular Activities 
+• Bootcamp on JavaScript & React.js from A to Z | Certificate     Mar’ 24 
+• CyberDrill: Cyber Security Workshop | Certificate                Feb’ 24 
+EDUCATION 
+• Lovely Professional University, Phagwara, India 
+Bachelor of Technology - Computer Science and Engineering — CGPA: 7.1 Aug 2023 – Present 
+• SR Edu Center,   Hanamakonda, Telangana 
+Intermediate — Percentage: 97.3 April 2021 - March 2023 
+• NSR High School, Areapally, HNK, Telangana 
+Matriculation — Percentage: 98 April 2020 - March 2021 
